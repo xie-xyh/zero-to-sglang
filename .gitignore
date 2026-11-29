@@ -1,0 +1,10 @@
+# Colab + Google Drive runtime caches & experiment artifacts
+.colab_cache/
+experiments/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+*.log
+.DS_Store
